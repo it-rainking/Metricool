@@ -1,0 +1,12 @@
+# Metricool - LinkGenerator
+# Automated Dropbox link generator for Metricool social media scheduling
+
+# Core Dependencies
+dropbox>=11.36.0
+requests>=2.31.0
+
+# UI (Optional - graceful degradation if not installed)
+rich>=13.7.0
+
+# Optional - for environment variables
+python-dotenv>=1.0.0

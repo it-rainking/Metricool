@@ -1,0 +1,43 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.pyc
+
+# Virtual Environment
+venv/
+env/
+ENV/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+Icon?
+
+# Environment variables (if you decide to use them)
+.env
+.env.local
+
+# Dropbox tokens and credentials
+dropbox_apps.json
+dropbox_tokens.txt
+TOKEN_DROPBOX.txt
+
+# Output files
+output/
+dropbox_links_*.txt
+
+# Excel files (optional - uncomment if you don't want to track them)
+# *.xlsx
+
+# Logs
+*.log
